@@ -1,0 +1,21 @@
+.pl-map { position: relative; width: 100%; max-width: 100%; isolation: isolate; font-family: inherit; font-size: 14px; line-height: 1.5; color: #172b3a; }
+.pl-map *, .pl-map *::before, .pl-map *::after { box-sizing: border-box; }
+.pl-map [hidden] { display: none !important; }
+.pl-map .pl-fallback, .pl-map .pl-public-image { display: block; width: 100%; height: auto; max-width: 100%; margin: 0; border: 0; padding: 0; border-radius: 0; }
+.pl-map .pl-public-canvas { position: relative; width: 100%; line-height: 0; }
+.pl-map .pl-public-svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; overflow: visible; }
+.pl-map .pl-public-region { stroke-width: 1; cursor: pointer; transition: fill-opacity .12s, stroke-opacity .12s; pointer-events: all; }
+.pl-map .pl-public-region.pl-active, .pl-map .pl-public-region:focus-visible { fill-opacity: .42; stroke: #fff; stroke-opacity: 1; stroke-width: 2; outline: none; }
+.pl-map .pl-tooltip { position: absolute; z-index: 10; width: max-content; max-width: min(350px, calc(100% - 16px)); padding: 17px 20px; background: #fff; color: #172b3a; border: 1px solid #d9e0e4; border-radius: 8px; box-shadow: 0 6px 28px #122d4130; text-align: left; font-size: 14px; line-height: 1.55; overflow-wrap: anywhere; }
+.pl-map .pl-tooltip.pl-pinned { position: relative; width: 100%; max-width: 100%; margin-top: 10px; }
+.pl-map .pl-tooltip-title { display: block; font-size: 17px; margin: 0 22px 8px 0; color: #172b3a; }
+.pl-map .pl-tooltip-code { display: block; color: #61727e; font-size: 12px; margin-top: -6px; margin-bottom: 8px; }
+.pl-map .pl-tooltip-row { display: flex; flex-wrap: wrap; gap: 0 5px; }
+.pl-map .pl-tooltip-row strong { font-weight: 700; }
+.pl-map .pl-tooltip-description { margin: 10px 0 0; white-space: pre-line; }
+.pl-map .pl-tooltip-close { position: absolute; right: 7px; top: 5px; display: grid; place-items: center; width: 28px; height: 28px; padding: 0; background: transparent; border: 0; box-shadow: none; color: #61727e; cursor: pointer; font-size: 23px; line-height: 1; }
+.pl-map .pl-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; padding: 14px 2px; font-size: 13px; line-height: 1.4; }
+.pl-map .pl-legend-item { display: inline-flex; align-items: center; gap: 8px; }
+.pl-map .pl-legend-dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; border: 1px solid #0002; }
+@media (prefers-reduced-motion: reduce) { .pl-map .pl-public-region { transition: none; } }
+.pl-map .pl-tooltip-close:focus-visible { outline: 2px solid #126d61; outline-offset: 3px; }
